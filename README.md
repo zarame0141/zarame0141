@@ -1,4 +1,4 @@
-## Hi there 👋
+## 今流行りのAIによる日本語化パッチを作っています。 👋
 
 <!--
 **zarame0141/zarame0141** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
